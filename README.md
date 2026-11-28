@@ -2,7 +2,7 @@
 
 A machine learning project that predicts whether a Titanic passenger would have survived, based on details like class, sex, age, fare, and port of embarkation. The model is a Random Forest Classifier, and the interface is built with Streamlit.
 
-![App Screenshot](screenshot.png)
+![App Screenshot](model.PNG)
 
 ## Features
 
